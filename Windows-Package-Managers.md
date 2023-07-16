@@ -1,19 +1,32 @@
 # Windows Package Manager (winget)
-Homepage: https://github.com/microsoft/winget-cli
-Source Code: https://github.com/microsoft/winget-cli
-Unofficial GUI Package: 
+Homepage: https://github.com/microsoft/winget-cli<br />
+Source Code: https://github.com/microsoft/winget-cli<br />
+Unofficial GUI Packages:<br />
+[winget install wingetui](https://github.com/marticliment/WingetUI) (Recommended)
 
 # Chocolatey (choco)
-Homepage: https://community.chocolatey.org/
-Source Code: https://github.com/chocolatey/choco
-Installation guide: https://chocolatey.org/install
-Find Packages: https://community.chocolatey.org/packages
-Unofficial GUI Package: [choco install chocolateygui](https://community.chocolatey.org/packages/ChocolateyGUI)
+Homepage: https://community.chocolatey.org/<br />
+Source Code: https://github.com/chocolatey/choco<br />
+Installation guide: https://chocolatey.org/install<br />
+Find Packages: https://community.chocolatey.org/packages<br />
+Unofficial GUI Packages:<br />
+[winget install wingetui](https://github.com/marticliment/WingetUI) (Recommended)<br />
+[choco install chocolateygui](https://community.chocolatey.org/packages/ChocolateyGUI)
 
 # Scoop (scoop)
-Homepage: https://scoop.sh/
-Source Code: https://github.com/ScoopInstaller/Scoop
-Wiki: https://github.com/ScoopInstaller/Scoop/wiki
-Installation Guide: https://scoop.sh/
-Find Packages: https://scoop.sh/#/apps
-Unofficial GUI Package: 
+Homepage: https://scoop.sh/<br />
+Source Code: https://github.com/ScoopInstaller/Scoop<br />
+Wiki: https://github.com/ScoopInstaller/Scoop/wiki<br />
+Installation Guide: https://scoop.sh/<br />
+Find Packages: https://scoop.sh/#/apps<br />
+Unofficial GUI Packages:<br />
+[winget install wingetui](https://github.com/marticliment/WingetUI) (Recommended)<br />
+[scoop install scoop-viewer](https://github.com/prezesp/scoop-viewer)<br />
+
+# PIP
+Unofficial GUI Packages:<br />
+[winget install wingetui](https://github.com/marticliment/WingetUI) (Recommended)
+
+# NPM
+Unofficial GUI Packages:<br />
+[winget install wingetui](https://github.com/marticliment/WingetUI) (Recommended)
