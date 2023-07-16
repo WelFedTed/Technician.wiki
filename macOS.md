@@ -7,7 +7,7 @@ https://macappstore.org/ (alternate search for brew packages)
 
 ## NTFS Driver
 [iBoy NTFS for Mac](https://iboysoft.com/ntfs-for-mac/) - Best **paid** option<br />
-[NTFS Disk by Omi](https://omiapps.com/product/1585757563) - Best **free** option (available on the [App Store](https://apps.apple.com/us/app/ntfs-disk-by-omi-ntfs/id1585757563))
+[NTFS Disk by Omi](https://omiapps.com/product/1585757563) - Best **free** & open source option (available on the [App Store](https://apps.apple.com/us/app/ntfs-disk-by-omi-ntfs/id1585757563))
 
 ## Data Recovery
 Disk Drill
