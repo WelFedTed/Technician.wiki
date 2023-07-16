@@ -17,7 +17,11 @@ iStatMenus
 
 ## Productivity
 [Rectangle Pro](https://rectangleapp.com/pro) - Best **paid** window manager ([brew install --cask rectangle](https://formulae.brew.sh/cask/rectangle))<br />
-[Rectangle](https://rectangleapp.com/) - Best **free** & open source window manager ([brew install --cask rectangle-pro](https://formulae.brew.sh/cask/rectangle-pro#default))
+[Rectangle](https://rectangleapp.com/) - Best **free** & open source window manager ([brew install --cask rectangle-pro](https://formulae.brew.sh/cask/rectangle-pro#default))<br />
+RayCast (Spotlight Replacement Launcher, best free option?) https://www.raycast.com/ ([brew install --cask raycast](https://formulae.brew.sh/cask/raycast#default))<br />
+RayCast Pro (best paid option?) https://www.raycast.com/pro<br />
+Alfred (RayCast alternative) https://www.alfredapp.com/<br />
+Warp (Terminal alternative) https://www.warp.dev/
 
 ## Virtualisation
 Parallels Desktop - Best **paid** option<br />
