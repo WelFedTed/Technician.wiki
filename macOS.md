@@ -1,0 +1,24 @@
+# Useful Tools
+
+## Package Manager
+Homebrew (https://brew.sh/)<br />
+Browse Homebrew Formulae (packages) - https://formulae.brew.sh/<br />
+https://macappstore.org/ (alternate search for brew packages)
+
+## NTFS Driver
+[iBoy NTFS for Mac](https://iboysoft.com/ntfs-for-mac/) - Best **paid** option<br />
+[NTFS Disk by Omi](https://omiapps.com/product/1585757563) - Best **free** option (available on the [App Store](https://apps.apple.com/us/app/ntfs-disk-by-omi-ntfs/id1585757563))
+
+## Data Recovery
+Disk Drill
+
+## System Monitoring
+iStatMenus
+
+## Productivity
+[Rectangle Pro](https://rectangleapp.com/pro) - Best **paid** window manager ([brew install --cask rectangle](https://formulae.brew.sh/cask/rectangle))<br />
+[Rectangle](https://rectangleapp.com/) - Best **free** window manager ([brew install --cask rectangle-pro](https://formulae.brew.sh/cask/rectangle-pro#default))
+
+## Virtualisation
+Parallels Desktop - Best **paid** option<br />
+VMWare Player - Best **free** option
