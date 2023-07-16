@@ -26,3 +26,8 @@ Warp (Terminal alternative) https://www.warp.dev/
 ## Virtualisation
 Parallels Desktop - Best **paid** option<br />
 VMWare Player - Best **free** option
+
+## OTHER TO SORT (rework this whole page)
+MediaInfo
+balenaEtcher
+OrbStack
