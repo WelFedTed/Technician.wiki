@@ -1,6 +1,9 @@
 # Windows Package Manager (winget)
 Homepage: https://github.com/microsoft/winget-cli<br />
 Source Code: https://github.com/microsoft/winget-cli<br />
+Find Packages:<br />
+https://winstall.app/ (Recommended)<br />
+https://winget.run/<br />
 Unofficial GUI Packages:<br />
 [winget install wingetui](https://github.com/marticliment/WingetUI) (Recommended)
 
